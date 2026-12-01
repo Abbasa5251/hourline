@@ -3,19 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hourline · World clock &amp; time zone converter for Android</title>
-<meta name="description" content="Hourline is a world clock and time zone converter that gets daylight saving right, every time. Join the closed beta on Google Play.">
+<title>Hourline: World Clock &amp; Time Zone Converter for Android</title>
+<meta name="description" content="Hourline is a free Android world clock and time zone converter that handles daylight saving automatically. Join the closed beta on Google Play today.">
+<link rel="canonical" href="https://hourline.adevtutorials.in/">
 <meta name="theme-color" content="#FBF6EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#10181A" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hourline.adevtutorials.in/">
-<meta property="og:title" content="Hourline · Every time zone, any moment.">
-<meta property="og:description" content="A world clock and time zone converter that gets daylight saving right, every time. Join the Android beta.">
+<meta property="og:title" content="Hourline: World Clock &amp; Time Zone Converter for Android">
+<meta property="og:description" content="A free Android world clock and time zone converter that handles daylight saving automatically. Join the closed beta on Google Play.">
 <meta property="og:image" content="https://hourline.adevtutorials.in/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.png">
 <link rel="preload" href="/fonts/BricolageGrotesque_700Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Hourline",
+      "description": "A free Android world clock and time zone converter that handles daylight saving automatically.",
+      "url": "https://hourline.adevtutorials.in/",
+      "image": "https://hourline.adevtutorials.in/og.png",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.hourline.app",
+      "license": "https://opensource.org/licenses/MIT",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "ADev Tutorials", "email": "hello@adevtutorials.in" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is Hourline free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Hourline is free, with no ads, no in-app purchases and no account. It's also open source." } },
+        { "@type": "Question", "name": "Is Hourline open source?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, under the MIT license. The code is on GitHub at github.com/Abbasa5251/hourline. Bug reports, ideas and pull requests are welcome." } },
+        { "@type": "Question", "name": "Which phones does Hourline run on?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Android phones, installed from Google Play. An iPhone version is planned." } },
+        { "@type": "Question", "name": "How do I join the Hourline closed beta?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Join the hourline-testers group on Google Groups, open the testing page on Google Play with the same Google account and tap Become a tester, then install Hourline from Google Play. It takes about two minutes." } },
+        { "@type": "Question", "name": "Does Hourline work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The city list and the time zone rules are built into the app, so search, conversions and clock changes all work without a connection." } },
+        { "@type": "Question", "name": "What data does Hourline collect?",
+          "acceptedAnswer": { "@type": "Answer", "text": "None. The app works offline and your cities stay on your phone. Joining the beta goes through Google Groups and Google Play." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="landing">
 <header class="top">
@@ -31,18 +69,20 @@
 <main>
   <section class="hero">
     <div class="hero-copy">
-      <p class="eyebrow">World clock · converter · meeting planner</p>
-      <h1>Every time zone, any&nbsp;moment.</h1>
-      <p class="lead">Hourline shows the time in all your cities and gets daylight saving right, every time.
-      Travel forward or back in time, find the hour that works for everyone, and see clock changes before they happen.</p>
+      <p class="eyebrow">Every time zone, any moment</p>
+      <h1>Hourline: World Clock &amp; Time Zone Converter for Android</h1>
+      <p class="lead">Hourline is a free Android world clock and time zone converter that handles daylight saving
+      automatically. See the time in all your cities, travel forward or back in time, find the hour that works for
+      everyone, and see clock changes before they happen.</p>
       <div class="cta">
         <a class="btn" href="#beta">Join the closed beta</a>
-        <span class="small">Android · free · no ads, no tracking</span>
+        <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.hourline.app" rel="noopener">Get it on Google Play</a>
       </div>
+      <p class="small">Android · free · works offline · no ads, no tracking</p>
     </div>
     <div class="hero-art">
       <figure class="phone"><img src="/img/02-home.webp" width="540" height="1080"
-        alt="Hourline home screen: London, Tokyo, Sydney and Dubai with their times, DST tags and a dial for time travel"></figure>
+        alt="Hourline world clock home screen: London, Tokyo, Sydney and Dubai with their times, DST tags and a dial for time travel"></figure>
     </div>
   </section>
 
@@ -66,7 +106,7 @@
         your next meeting.</p>
       </div>
       <figure class="phone"><img src="/img/03-compare.webp" width="540" height="1080" loading="lazy"
-        alt="Compare screen: a 24-hour grid of work, free and night hours for each city with the best overlap highlighted"></figure>
+        alt="Hourline compare screen: a 24-hour grid of work, free and night hours for each city with the best overlap highlighted"></figure>
     </article>
 
     <article class="feature">
@@ -77,7 +117,7 @@
         that’s skipped when clocks spring forward and Hourline warns you instead of quietly guessing.</p>
       </div>
       <figure class="phone"><img src="/img/04-convert.webp" width="540" height="1080" loading="lazy"
-        alt="Convert screen: 7:19 AM in San Francisco is 3:19 PM in London, BST (UTC+1)"></figure>
+        alt="Hourline time zone converter: 7:19 AM in San Francisco is 3:19 PM in London, BST (UTC+1)"></figure>
     </article>
 
     <article class="feature">
@@ -88,7 +128,7 @@
         moves afterwards.</p>
       </div>
       <figure class="phone"><img src="/img/05-dst-alert.webp" width="540" height="1080" loading="lazy"
-        alt="Card reading: Clocks change on Sun, Oct 25. London falls back 1 hr at 2:00 AM. After that, London will be 7 hrs ahead of San Francisco."></figure>
+        alt="Hourline clock change card: Clocks change on Sun, Oct 25. London falls back 1 hr at 2:00 AM. After that, London will be 7 hrs ahead of San Francisco."></figure>
     </article>
 
     <article class="feature">
@@ -99,7 +139,7 @@
         with your font size.</p>
       </div>
       <figure class="phone"><img src="/img/08-dark.webp" width="540" height="1080" loading="lazy"
-        alt="Hourline home screen in dark mode"></figure>
+        alt="Hourline world clock and time zone converter in dark mode"></figure>
     </article>
   </section>
 
@@ -112,6 +152,27 @@
       <li><strong>240</strong><span>real-world conversions checked against timeanddate.com</span></li>
       <li><strong>0</strong><span>bytes of your data collected. No account, no ads</span></li>
     </ul>
+  </section>
+
+  <section class="glance" aria-labelledby="glance-title">
+    <h2 id="glance-title">Hourline at a glance</h2>
+    <div class="glance-grid">
+      <article>
+        <h3>Supported devices and requirements</h3>
+        <p>Hourline runs on Android phones and installs from Google Play. An iPhone version is planned. It works
+        fully offline and needs no account.</p>
+      </article>
+      <article>
+        <h3>Privacy and data collection</h3>
+        <p>Hourline collects zero bytes of data. Your cities stay on your phone, there are no ads or trackers, and the
+        app is open source under the MIT license. See the <a href="/privacy">privacy policy</a>.</p>
+      </article>
+      <article>
+        <h3>Pricing and availability</h3>
+        <p>Hourline is free: no ads, no in-app purchases and no account. It's in closed beta on Google Play right now,
+        and anyone can <a href="#beta">join the beta</a>.</p>
+      </article>
+    </div>
   </section>
 
   <section id="beta" class="beta" aria-labelledby="beta-title">
@@ -144,7 +205,7 @@
     <h2 id="faq-title">Questions</h2>
     <details>
       <summary>Is Hourline free?</summary>
-      <p>Yes. No ads, no in-app purchases, no account. It's also open source.</p>
+      <p>Yes. Hourline is free, with no ads, no in-app purchases and no account. It's also open source.</p>
     </details>
     <details>
       <summary>Is Hourline open source?</summary>
@@ -153,11 +214,23 @@
       <a href="https://github.com/Abbasa5251/hourline/blob/master/CONTRIBUTING.md">contributing guide</a>.</p>
     </details>
     <details>
-      <summary>Which phones does it run on?</summary>
-      <p>Android phones from Google Play. An iPhone version is planned.</p>
+      <summary>Which phones does Hourline run on?</summary>
+      <p>Android phones, installed from Google Play. An iPhone version is planned.</p>
     </details>
     <details>
-      <summary>What data do you collect?</summary>
+      <summary>How do I join the Hourline closed beta?</summary>
+      <p>Join the <a href="https://groups.google.com/g/hourline-testers" rel="noopener">hourline-testers group</a> on
+      Google Groups, open the <a href="https://play.google.com/apps/testing/com.hourline.app" rel="noopener">testing
+      page</a> on Google Play with the same Google account and tap <em>Become a tester</em>, then install Hourline from
+      Google Play. It takes about two minutes. The <a href="#beta">steps above</a> walk you through it.</p>
+    </details>
+    <details>
+      <summary>Does Hourline work offline?</summary>
+      <p>Yes. The city list and the time zone rules are built into the app, so search, conversions and clock changes
+      all work without a connection.</p>
+    </details>
+    <details>
+      <summary>What data does Hourline collect?</summary>
       <p>None. The app works offline and your cities stay on your phone. Joining the beta goes through Google Groups and
       Google Play. See the <a href="/privacy">privacy policy</a>.</p>
     </details>
